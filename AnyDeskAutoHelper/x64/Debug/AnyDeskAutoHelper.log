@@ -1,0 +1,4 @@
+﻿  Main.cpp
+C:\Users\admin\source\repos\AnyDeskAutoHelper\AnyDeskAutoHelper\Main.cpp(65,37): warning C4312: 'type cast': conversion from 'uint32_t' to 'LPCVOID' of greater size
+C:\Users\admin\source\repos\AnyDeskAutoHelper\AnyDeskAutoHelper\Main.cpp(87,45): warning C4312: 'type cast': conversion from 'uint32_t' to 'LPCVOID' of greater size
+  AnyDeskAutoHelper.vcxproj -> C:\Users\admin\source\repos\AnyDeskAutoHelper\x64\Debug\AnyDeskAutoHelper.exe
